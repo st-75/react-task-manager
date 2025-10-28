@@ -8,7 +8,7 @@ import { BrowserRouter } from 'react-router';
 import { ToastContainer } from 'react-toastify';
 
 createRoot(document.getElementById('root')).render(
-  <BrowserRouter>
+  <BrowserRouter basename='react-task-manager'>
     <div className='container'>
       <App/>
       <ToastContainer autoClose={2000}/>
